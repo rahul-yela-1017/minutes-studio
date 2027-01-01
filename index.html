@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Minutes Studio</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="mark" aria-hidden="true">M</span> Minutes Studio</div>
+    <span class="provider"><i></i> Gemini</span>
+  </header>
+  <main>
+    <div class="intro">
+      <p class="eyebrow">MEETING WORKSPACE</p>
+      <h1>Meeting minutes</h1>
+      <p>Turn rough notes into a clear summary, decisions and action items.</p>
+    </div>
+    <div class="workspace">
+      <section class="card">
+        <div class="card-heading"><span class="number">01</span><h2>Meeting notes</h2></div>
+        <p class="description">Paste your notes or start with an example.</p>
+        <label for="notes" class="sr">Meeting notes</label>
+        <textarea id="notes" maxlength="80000" placeholder="Write or paste your meeting notes here…"></textarea>
+        <div class="meta"><button id="sample" class="link">Load sample</button><span id="count">0 characters</span></div>
+        <button id="generate" class="primary">Generate minutes <span aria-hidden="true">→</span></button>
+        <div id="message" role="status" aria-live="polite"></div>
+      </section>
+      <section class="card output">
+        <div class="card-heading"><span class="number">02</span><h2>Generated minutes</h2></div>
+        <div id="empty" class="empty">
+          <div class="document" aria-hidden="true"><b></b><b></b><b></b></div>
+          <h3>Nothing here yet</h3>
+          <p>Your generated minutes will appear here.</p>
+        </div>
+        <div id="result" hidden></div>
+        <div id="result-tools" hidden><button id="copy" class="secondary">Copy minutes</button><div id="usage"></div></div>
+      </section>
+    </div>
+    <footer>Minutes Studio <span>·</span> Powered by Google Gemini</footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
